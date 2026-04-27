@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-html-parser:perl-html-parser:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "perl",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(HTML::Tagset) >= 3.24",
+      "perl(HTTP::Message) >= 6.46"
+    ],
+    "Requires": [
+      "perl",
+      "perl(HTML::Tagset) >= 3.24",
+      "perl(HTTP::Message) >= 6.46"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-HTML-Parser@3.83-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "cdd168e632ae8f3804508e4a3a2661f7ce66deec3bc6ee586f752038df76750a",
+  "metadata_format": 2,
+  "package_dir": "perl-HTML-Parser",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-HTML-Parser.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "HTML-Parser-3.83.tar.gz",
+        "gost12": "e2a93efe4dbb449d7967011e490471759bba278a8bce822ab91391fd1c0e720f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "HTML-Parser-3.83.tar.gz",
+        "remote_url": "https://www.cpan.org/authors/id/O/OA/OALDERS/HTML-Parser-3.83.tar.gz",
+        "sha256": "7278ce9791256132b26a71a5719451844704bb9674b58302c3486df43584f8c0",
+        "size": 151224,
+        "token": "https://www.cpan.org/authors/id/O/OA/OALDERS/HTML-Parser-3.83.tar.gz",
+        "wanted": "HTML-Parser-3.83.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.83-1",
+    "gost12": "9f35f81ef3c250a7aa72630119d9aff2e263da17ef2d4c4362b1fbb591c2042f",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-HTML-Parser",
+    "preprocessed_sha256": "f92af7650244bfef23e2f27f9f18a2a470a074a598365d26e5ad12c195b0899f",
+    "release": "1",
+    "sha256": "12d04f276f86a6d2c8bd0594c617d07ab1efb118d78d10ecda8a528bf71808f5",
+    "summary": "Perl modules for parsing and extracting information from HTML documents",
+    "url": "https://metacpan.org/pod/HTML::Parser",
+    "version": "3.83"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "metacpan.org",
+      "www.cpan.org"
+    ]
+  }
+}

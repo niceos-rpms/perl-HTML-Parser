@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "HTML-Parser-3.83.tar.gz",
+      "gost12": "e2a93efe4dbb449d7967011e490471759bba278a8bce822ab91391fd1c0e720f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "HTML-Parser-3.83.tar.gz",
+      "remote_url": "https://www.cpan.org/authors/id/O/OA/OALDERS/HTML-Parser-3.83.tar.gz",
+      "sha256": "7278ce9791256132b26a71a5719451844704bb9674b58302c3486df43584f8c0",
+      "size": 151224,
+      "token": "https://www.cpan.org/authors/id/O/OA/OALDERS/HTML-Parser-3.83.tar.gz",
+      "wanted": "HTML-Parser-3.83.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-HTML-Parser",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.83-1",
+    "name": "perl-HTML-Parser",
+    "release": "1",
+    "version": "3.83"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-HTML-Parser.spec",
+    "gost12": "9f35f81ef3c250a7aa72630119d9aff2e263da17ef2d4c4362b1fbb591c2042f",
+    "preprocessed_sha256": "f92af7650244bfef23e2f27f9f18a2a470a074a598365d26e5ad12c195b0899f",
+    "sha256": "12d04f276f86a6d2c8bd0594c617d07ab1efb118d78d10ecda8a528bf71808f5"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-HTML-Parser",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.83-1",
+        "old": "3.83-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-HTML-Parser",
+        "old": "perl-HTML-Parser"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.83",
+        "old": "3.83"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "HTML-Parser-3.83.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "12d04f276f86a6d2c8bd0594c617d07ab1efb118d78d10ecda8a528bf71808f5",
+      "exists_in_core": true,
+      "new_sha256": "12d04f276f86a6d2c8bd0594c617d07ab1efb118d78d10ecda8a528bf71808f5",
+      "old_lock_sha256": "12d04f276f86a6d2c8bd0594c617d07ab1efb118d78d10ecda8a528bf71808f5"
+    },
+    "spec_file": "perl-HTML-Parser.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-HTML-Parser",
+  "run_id": "20260427T175349Z"
+}

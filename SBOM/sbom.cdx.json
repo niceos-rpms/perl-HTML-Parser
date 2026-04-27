@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/HTML::Parser"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-HTML-Parser",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-HTML-Parser"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.83-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "12d04f276f86a6d2c8bd0594c617d07ab1efb118d78d10ecda8a528bf71808f5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cdd168e632ae8f3804508e4a3a2661f7ce66deec3bc6ee586f752038df76750a"
+        }
+      ],
+      "purl": "pkg:rpm/perl-HTML-Parser@3.83-1",
+      "type": "library",
+      "version": "3.83-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7278ce9791256132b26a71a5719451844704bb9674b58302c3486df43584f8c0"
+        }
+      ],
+      "name": "HTML-Parser-3.83.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.cpan.org/authors/id/O/OA/OALDERS/HTML-Parser-3.83.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "HTML-Parser-3.83.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/pod/HTML::Parser"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-HTML-Parser",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-HTML-Parser"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.83-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "12d04f276f86a6d2c8bd0594c617d07ab1efb118d78d10ecda8a528bf71808f5"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "cdd168e632ae8f3804508e4a3a2661f7ce66deec3bc6ee586f752038df76750a"
+        }
+      ],
+      "purl": "pkg:rpm/perl-HTML-Parser@3.83-1",
+      "type": "library",
+      "version": "3.83-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
